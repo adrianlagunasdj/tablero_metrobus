@@ -6,6 +6,7 @@ metrobus = pd.read_csv("metrobus_limpio.csv")
 lineas = sorted(metrobus["linea"].unique())  # Corregido: metro -> metrobus
 
 app = Dash(__name__)
+server = app.server
 
 app.layout = html.Div([
     html.Div(html.H2("Afluencia del Metrobus de la CDMX"), className="encabezado"),
